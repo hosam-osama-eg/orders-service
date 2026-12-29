@@ -7,6 +7,7 @@ serves two things right now: a health check and the latest paid orders.
 
 - `GET /health` - liveness check.
 - `GET /orders` - the 50 most recent paid orders.
+- `GET /orders/export` - paid orders with their line items, for the accounting sheet.
 
 ## Running it
 
